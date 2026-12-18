@@ -1,6 +1,11 @@
-# RAW Project
+# RAW
 
-A powerful and flexible LLM interface library for Gemini and other models, designed for modern Python applications, featuring a robust Agent framework.
+[![PyPI](https://img.shields.io/pypi/v/raw-agents)](https://pypi.org/project/raw-agents/)
+[![CI](https://github.com/siddharth200119/RAW/actions/workflows/ci.yml/badge.svg)](https://github.com/siddharth200119/RAW/actions/workflows/ci.yml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://pypi.org/project/raw-agents/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+RAW is an async Python framework for building LLM agents. One API covers Gemini, OpenAI, Anthropic, Groq and self-hosted vLLM, and the `Agent` adds tool calling, sub-agents, on-demand skills, automatic context compaction, decision-model routing and OpenTelemetry metrics. Install it from PyPI as `raw-agents`.
 
 ## Features
 
